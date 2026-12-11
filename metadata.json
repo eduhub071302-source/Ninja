@@ -1,0 +1,6 @@
+{
+  "name": "KAGE: Shadow Blade",
+  "description": "A dark silhouette 2D shadow ninja action platformer with stealth, tricky obstacles, multi-weapon combat from knuckles to katana and gun, and progressively harder stages.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
